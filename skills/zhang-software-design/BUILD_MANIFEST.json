@@ -1,0 +1,44 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "SKILL.md": "116063cdd79b2f36f9c3e4f6a6f2446d656f4491fa725ffdd48d2f535290038a",
+    "references/capabilities/abstraction-design.md": "a921f67222b676c918d49a62bd9d205cca0513404e7fe3dcb26b0bbed30829c3",
+    "references/capabilities/business-decomposition.md": "1d0f2563d922ab5eeddd4efdecb10bd6b054101e23dcfdf590b57bab25a826c0",
+    "references/capabilities/concept-language.md": "cf8d4d11862c4c2cb09d8a60fb12ac3048f691748f5708e1a6adb7cacaac42f7",
+    "references/capabilities/context-mapping.md": "6b3b88c4af39f8c907f92eb1ab3e04cdcc3d910469469f5e55c86ba689d38cb2",
+    "references/capabilities/contracts-and-layers.md": "7fcdd8b2fd53c7349d3e359b9bb4acc5fb0c40a9265c96dc98258aca81d2c2cc",
+    "references/capabilities/evolution-and-verification.md": "e0a8b6dfdd2d729acb0db1c7ad91e6612fcb1ea11926d73fd65abe936844f613",
+    "references/capabilities/principles-and-patterns.md": "033a7dc0d5753becc98fd559fcc0e4b9547bb44dc7a82a778649dd6560cd62f4",
+    "references/capabilities/purposeful-classification.md": "bb9f947410dca7589603d1efbfb916db46a92d710e875901986fa01a1e577d54",
+    "references/capabilities/readable-functions.md": "56b2d160b819df2287afea4d272b56b7d3a546aeb2f4585dd2e2f30bc6f9ab23",
+    "references/capabilities/reasoning-review.md": "d08a7a7dd1cdeecf9087d920a404b29ff5f28ec8ee37fc9a9f792d2592b0daff",
+    "references/capabilities/reuse-and-downshift.md": "64b1151735a2728f583ee245be400c7a4985f18170ff5ed766434076309c3c93",
+    "references/capabilities/scenario-matrix.md": "c6f24391079be9b8a16ea34ad68d2a0e0647bb0c312bfcdeacf259d48f26e264",
+    "references/capabilities/traceable-domain-model.md": "f7a44c6abfee5b301867a85fdd2f4cba21c7a017ae5a8fb0e03dba4ff2c09370",
+    "references/capabilities/use-case-modeling.md": "5135a896b3e6f3489cdd14f06576d57a5b529306da3cd08dd1fce3d708746a7b",
+    "references/capability-index.md": "a0186fded4654d465699fab4bae6dea38b80c8c92aab1f8443bc9dd7b7987f93",
+    "references/cheatsheet.md": "0ec5d247af3aaefcb03ec9c826365295370597e90d143cc6d91962a29f7faa59",
+    "references/glossary.md": "b8fd822384f3b0033b3fd03d37a2ed34089f3ab15352135ad559cda7a405e5c1",
+    "references/overview.md": "8da05782ff6c8329f429b0d6c90bcf4f42d87dd49e82ee6538b6e6ece877831f"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zhang-software-design",
+  "bundle_sha256": "c976309326879ed209586cd1d1f5533aeec92900184ad54f96c03b2263bb7820",
+  "variant": "single",
+  "run_id": "run-20261209-013541-f59864",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 2,
+    "promoted_count": 0,
+    "capability_count": 14,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

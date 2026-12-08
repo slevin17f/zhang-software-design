@@ -1,0 +1,48 @@
+{
+  "skill": "zhang-software-design",
+  "version": "1.0.0",
+  "test_cases": [
+    {
+      "id": "t1",
+      "type": "should_trigger",
+      "prompt": "帮我从需求分解业务并建立领域模型",
+      "expected_behavior": "should_trigger"
+    },
+    {
+      "id": "t2",
+      "type": "should_trigger",
+      "prompt": "这几个方法重复，怎样抽象和复用？",
+      "expected_behavior": "should_trigger"
+    },
+    {
+      "id": "t3",
+      "type": "should_trigger",
+      "prompt": "审阅长函数及模块依赖，给重构方案",
+      "expected_behavior": "should_trigger"
+    },
+    {
+      "id": "t4",
+      "type": "should_not_trigger",
+      "prompt": "Python列表如何取长度？",
+      "expected_behavior": "should_not_trigger"
+    },
+    {
+      "id": "t5",
+      "type": "should_not_trigger",
+      "prompt": "明天上海天气如何？",
+      "expected_behavior": "should_not_trigger"
+    },
+    {
+      "id": "t6",
+      "type": "edge_case",
+      "prompt": "仅解释书中四色建模术语",
+      "expected_behavior": "edge_case"
+    },
+    {
+      "id": "t7",
+      "type": "should_not_trigger",
+      "prompt": "请做分布式复制的一致性和故障历史评审",
+      "expected_behavior": "route to ddia-design-review"
+    }
+  ]
+}

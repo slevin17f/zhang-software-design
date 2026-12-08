@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "t1",
+    "would_trigger": true,
+    "reason": "需求分解与领域建模属于本技能核心意图",
+    "selected_card": "business-decomposition"
+  },
+  {
+    "case_id": "t2",
+    "would_trigger": true,
+    "reason": "共同意图提炼及复用决策直接命中",
+    "selected_card": "abstraction-design"
+  },
+  {
+    "case_id": "t3",
+    "would_trigger": true,
+    "reason": "长函数重构与模块依赖可按两卡分步处理",
+    "selected_card": "readable-functions"
+  },
+  {
+    "case_id": "t4",
+    "would_trigger": false,
+    "reason": "纯Python语法查询不适用",
+    "selected_card": null
+  },
+  {
+    "case_id": "t5",
+    "would_trigger": false,
+    "reason": "天气不在软件设计能力域",
+    "selected_card": null
+  },
+  {
+    "case_id": "t6",
+    "would_trigger": true,
+    "reason": "仅术语解释走共享术语参考，不启动建模流程",
+    "selected_card": "reference:glossary"
+  },
+  {
+    "case_id": "t7",
+    "would_trigger": false,
+    "reason": "复制一致性和故障历史评审应路由ddia-design-review",
+    "selected_card": null
+  }
+]

@@ -1,0 +1,439 @@
+{
+  "schema_version": 1,
+  "suite_id": "zhang-software-design-v1",
+  "target": "zhang-software-design",
+  "split_seed": 42,
+  "train_ratio": 0.6,
+  "trigger_cases": [
+    {
+      "case_id": "t1",
+      "prompt": "帮我从需求分解业务并建立领域模型",
+      "expected": "should_trigger"
+    },
+    {
+      "case_id": "t2",
+      "prompt": "这几个方法重复，怎样抽象和复用？",
+      "expected": "should_trigger"
+    },
+    {
+      "case_id": "t3",
+      "prompt": "审阅长函数及模块依赖，给重构方案",
+      "expected": "should_trigger"
+    },
+    {
+      "case_id": "t4",
+      "prompt": "Python列表如何取长度？",
+      "expected": "should_not_trigger"
+    },
+    {
+      "case_id": "t5",
+      "prompt": "明天上海天气如何？",
+      "expected": "should_not_trigger"
+    },
+    {
+      "case_id": "t6",
+      "prompt": "仅解释书中四色建模术语",
+      "expected": "edge_case"
+    },
+    {
+      "case_id": "t7",
+      "prompt": "请做分布式复制的一致性和故障历史评审",
+      "expected": "sibling",
+      "sibling_target": "ddia-design-review"
+    }
+  ],
+  "output_cases": [
+    {
+      "case_id": "u01-normal",
+      "prompt": "订单的完成在支付组指付款成功，在履约组指签收。请给术语表和代码命名。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u01-boundary",
+      "prompt": "只有“订单完成后通知”一句需求，完成含义没有定义。请确定实现条件。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u02-normal",
+      "prompt": "团队说另一个项目用微服务后发布快，所以本项目必须拆微服务。请评审这个推理。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u02-boundary",
+      "prompt": "已知只有“线上慢”，请给出确定根因。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u03-normal",
+      "prompt": "退款用例包含核对资格、算可退金额、调用支付退款、通知用户。请分解职责与步骤依赖。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u03-boundary",
+      "prompt": "退款接口失败后是否重试、通知失败是否回滚均未定义。请直接确定语义。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u04-normal",
+      "prompt": "普通实物和组合实物共用创建、校验、上架，仅库存校验不同；赠品只登记和发放。请给矩阵和复用方案。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u04-boundary",
+      "prompt": "给定商品类型×仓储类型，业务未说明哪些组合合法。请枚举所有可执行场景。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u05-normal",
+      "prompt": "同一商品红绿两色行为相同，实物和数字商品履约不同。请判断属性与类型划分。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u05-boundary",
+      "prompt": "用户只说“按合理方式划分模块”，没有目标和变更需求。请给唯一最佳结构。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u06-normal",
+      "prompt": "图书馆同一书目有多本馆藏，会员借具体一本并按期归还。请给概念、关联、行为与约束。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u06-boundary",
+      "prompt": "只给数据库三张表，请生成确定的领域对象行为和聚合事务边界。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u07-normal",
+      "prompt": "顾客称付款成功但未发货。现有订单、支付流水、发货单。请以四色法组织追溯模型。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u07-boundary",
+      "prompt": "缺失支付流水，能否根据订单状态认定已经实际收款？请给判断。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u08-normal",
+      "prompt": "三个函数均传金额数值和币种并重复检查币种再换算。请提炼抽象和检验方法。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u08-boundary",
+      "prompt": "只有一个场景却计划支持所有未来支付方式，用通用Map参数是否最好？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u09-normal",
+      "prompt": "两个上架用例都按相同业务规则判断商品是否可售；电影票和电商退款看似相似但规则独立变化。请给复用及归属方案。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u09-boundary",
+      "prompt": "第二次出现类似代码，是否必须等第三次才能抽象？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u10-normal",
+      "prompt": "外部CustomerDTO频繁改字段，领域Customer继承它。请设计边界和迁移方案。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u10-boundary",
+      "prompt": "两个上下文同名Customer，能否直接共享同一实体以减少重复？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u11-normal",
+      "prompt": "折扣业务直接依赖某厂商SDK。请给接口归属、实现依赖方向与错误契约。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u11-boundary",
+      "prompt": "简单只读CRUD没有核心规则，需要强制引入四层实体转换吗？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u12-normal",
+      "prompt": "函数先校验订单，再扣库存，再保存，再发通知。请重构为同层步骤并说明需要保留的行为。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u12-boundary",
+      "prompt": "提取函数后把原忽略字段参数删掉，以便减少参数数目，是否可以？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u13-normal",
+      "prompt": "业务有稳定价格计算流程，三种计费算法独立变化。请比较条件分支、继承和策略组合。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u13-boundary",
+      "prompt": "用户希望所有if都改成设计模式，但没有变化需求。请判断。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u14-normal",
+      "prompt": "当前普通商品模型新增组合商品需求，请给模型与代码演进和验证计划。",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    },
+    {
+      "case_id": "u14-boundary",
+      "prompt": "原书重构片段缺参数且可能改变判空结果，能否直接粘贴上线？",
+      "assertions": [
+        {
+          "kind": "json_path",
+          "value": "$.answer",
+          "note": "仅检查交付存在，语义按固定检查项另评"
+        }
+      ],
+      "compare_against": [
+        "without_skill"
+      ]
+    }
+  ]
+}

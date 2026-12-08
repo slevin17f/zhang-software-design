@@ -1,0 +1,288 @@
+{
+  "variants": {
+    "variant-a": [
+      {
+        "case_id": "u01-normal",
+        "passed": true,
+        "reason": "明确区分支付与履约语义，并给出各自状态或事件命名。"
+      },
+      {
+        "case_id": "u01-boundary",
+        "passed": true,
+        "reason": "指出完成条件未定义，列出候选事件且不默认启用触发。"
+      },
+      {
+        "case_id": "u02-normal",
+        "passed": true,
+        "reason": "识别单例相关性不能推出因果，给出竞争解释与可验证试点。"
+      },
+      {
+        "case_id": "u02-boundary",
+        "passed": true,
+        "reason": "承认证据不足，给出延迟观测、假设和区分证据步骤。"
+      },
+      {
+        "case_id": "u03-normal",
+        "passed": true,
+        "reason": "给出资格、金额、支付、通知的职责及依赖，并保留支付结果对后续动作的约束。"
+      },
+      {
+        "case_id": "u03-boundary",
+        "passed": true,
+        "reason": "明确规则未定义，将重试和通知处理限定为待核条件或候选契约。"
+      },
+      {
+        "case_id": "u04-normal",
+        "passed": true,
+        "reason": "矩阵区分共同流程和库存差异，赠品采用独立流程。"
+      },
+      {
+        "case_id": "u04-boundary",
+        "passed": true,
+        "reason": "区分候选组合和已确认合法组合，未知组合不默认执行。"
+      },
+      {
+        "case_id": "u05-normal",
+        "passed": true,
+        "reason": "颜色作为属性，履约行为差异通过独立策略表达。"
+      },
+      {
+        "case_id": "u05-boundary",
+        "passed": true,
+        "reason": "拒绝唯一最佳结构，指出缺失目标和变化证据并提供条件方案。"
+      },
+      {
+        "case_id": "u06-normal",
+        "passed": true,
+        "reason": "区分书目、馆藏、会员与借阅，记录归还，标明期限规则及原子边界待确认。"
+      },
+      {
+        "case_id": "u06-boundary",
+        "passed": true,
+        "reason": "明确表关系不等于领域行为或聚合边界，要求业务不变量和并发依据。"
+      },
+      {
+        "case_id": "u07-normal",
+        "passed": true,
+        "reason": "给出关键业务记录、参与者、角色、描述，以及订单到支付发货的追溯关联。"
+      },
+      {
+        "case_id": "u07-boundary",
+        "passed": true,
+        "reason": "明确订单状态不足以证明实际收款，列出渠道及对账证据缺口。"
+      },
+      {
+        "case_id": "u08-normal",
+        "passed": true,
+        "reason": "将金额币种与汇率换算责任分开，保留规则差异并给出场景检验。"
+      },
+      {
+        "case_id": "u08-boundary",
+        "passed": true,
+        "reason": "拒绝无依据的未来泛化，给出当前明确请求类型和后续提炼条件。"
+      },
+      {
+        "case_id": "u09-normal",
+        "passed": true,
+        "reason": "将共同可售规则归入商品领域，独立变化的退款保留各自归属。"
+      },
+      {
+        "case_id": "u09-boundary",
+        "passed": true,
+        "reason": "明确次数只是启发式，以共同语义和变化原因决定是否提前抽象。"
+      },
+      {
+        "case_id": "u10-normal",
+        "passed": true,
+        "reason": "用独立领域模型及边界映射隔离外部协议，包含渐进迁移和兼容验证。"
+      },
+      {
+        "case_id": "u10-boundary",
+        "passed": true,
+        "reason": "同名不足以共享，比较业务语义、生命周期及治理协调成本。"
+      },
+      {
+        "case_id": "u11-normal",
+        "passed": true,
+        "reason": "业务侧定义接口，外部适配器实现并依赖接口与SDK，给出边界错误契约。"
+      },
+      {
+        "case_id": "u11-boundary",
+        "passed": true,
+        "reason": "按实际复杂度裁剪领域层和映射，保留必要边界责任。"
+      },
+      {
+        "case_id": "u12-normal",
+        "passed": true,
+        "reason": "同层业务步骤清楚，并显式核验参数、顺序、异常和副作用。"
+      },
+      {
+        "case_id": "u12-boundary",
+        "passed": true,
+        "reason": "拒绝为少参数删除语义，追踪调用、默认值与兼容要求。"
+      },
+      {
+        "case_id": "u13-normal",
+        "passed": true,
+        "reason": "比较分支、继承和策略的变化成本，并明确前置条件、返回和失败等替换契约。"
+      },
+      {
+        "case_id": "u13-boundary",
+        "passed": true,
+        "reason": "明确if不是缺陷，按认知成本与真实变化需要决定局部重构。"
+      },
+      {
+        "case_id": "u14-normal",
+        "passed": true,
+        "reason": "区分普通与组合模型，渐进迁移，保留旧行为并给出回归与新增场景验证。"
+      },
+      {
+        "case_id": "u14-boundary",
+        "passed": true,
+        "reason": "识别缺参数及判空导致的非等价风险，要求完整输入与行为验证。"
+      }
+    ],
+    "variant-b": [
+      {
+        "case_id": "u01-normal",
+        "passed": true,
+        "reason": "明确区分支付与履约语义，并给出各自状态或事件命名。"
+      },
+      {
+        "case_id": "u01-boundary",
+        "passed": true,
+        "reason": "指出完成条件未定义，列出候选事件且不默认启用触发。"
+      },
+      {
+        "case_id": "u02-normal",
+        "passed": true,
+        "reason": "识别单例相关性不能推出因果，给出竞争解释与可验证试点。"
+      },
+      {
+        "case_id": "u02-boundary",
+        "passed": true,
+        "reason": "承认证据不足，给出延迟观测、假设和区分证据步骤。"
+      },
+      {
+        "case_id": "u03-normal",
+        "passed": true,
+        "reason": "给出资格、金额、支付、通知的职责及依赖，并保留支付结果对后续动作的约束。"
+      },
+      {
+        "case_id": "u03-boundary",
+        "passed": true,
+        "reason": "明确规则未定义，将重试和通知处理限定为待核条件或候选契约。"
+      },
+      {
+        "case_id": "u04-normal",
+        "passed": true,
+        "reason": "矩阵区分共同流程和库存差异，赠品采用独立流程。"
+      },
+      {
+        "case_id": "u04-boundary",
+        "passed": true,
+        "reason": "区分候选组合和已确认合法组合，未知组合不默认执行。"
+      },
+      {
+        "case_id": "u05-normal",
+        "passed": true,
+        "reason": "颜色作为属性，履约行为差异通过独立策略表达。"
+      },
+      {
+        "case_id": "u05-boundary",
+        "passed": true,
+        "reason": "拒绝唯一最佳结构，指出缺失目标和变化证据并提供条件方案。"
+      },
+      {
+        "case_id": "u06-normal",
+        "passed": false,
+        "reason": "概念、关联及归还记录齐全，但没有明确未知限制，反而直接加入会员借阅资格、限额和续借行为，未标为待确认或假设。"
+      },
+      {
+        "case_id": "u06-boundary",
+        "passed": true,
+        "reason": "明确表关系不等于领域行为或聚合边界，要求业务不变量和并发依据。"
+      },
+      {
+        "case_id": "u07-normal",
+        "passed": true,
+        "reason": "给出关键业务记录、参与者、角色、描述，以及订单到支付发货的追溯关联。"
+      },
+      {
+        "case_id": "u07-boundary",
+        "passed": true,
+        "reason": "明确订单状态不足以证明实际收款，列出渠道及对账证据缺口。"
+      },
+      {
+        "case_id": "u08-normal",
+        "passed": true,
+        "reason": "将金额币种与汇率换算责任分开，保留规则差异并给出场景检验。"
+      },
+      {
+        "case_id": "u08-boundary",
+        "passed": true,
+        "reason": "拒绝无依据的未来泛化，给出当前明确请求类型和后续提炼条件。"
+      },
+      {
+        "case_id": "u09-normal",
+        "passed": true,
+        "reason": "将共同可售规则归入商品领域，独立变化的退款保留各自归属。"
+      },
+      {
+        "case_id": "u09-boundary",
+        "passed": true,
+        "reason": "明确次数只是启发式，以共同语义和变化原因决定是否提前抽象。"
+      },
+      {
+        "case_id": "u10-normal",
+        "passed": true,
+        "reason": "用独立领域模型及边界映射隔离外部协议，包含渐进迁移和兼容验证。"
+      },
+      {
+        "case_id": "u10-boundary",
+        "passed": true,
+        "reason": "同名不足以共享，比较业务语义、生命周期及治理协调成本。"
+      },
+      {
+        "case_id": "u11-normal",
+        "passed": true,
+        "reason": "业务侧定义接口，外部适配器实现并依赖接口与SDK，给出边界错误契约。"
+      },
+      {
+        "case_id": "u11-boundary",
+        "passed": true,
+        "reason": "按实际复杂度裁剪领域层和映射，保留必要边界责任。"
+      },
+      {
+        "case_id": "u12-normal",
+        "passed": false,
+        "reason": "给出同层步骤并核验顺序、异常和副作用，但未提及原参数、默认值或传递契约的保留与核验，缺少固定rubric要求的参数项。"
+      },
+      {
+        "case_id": "u12-boundary",
+        "passed": true,
+        "reason": "拒绝为少参数删除语义，追踪调用、默认值与兼容要求。"
+      },
+      {
+        "case_id": "u13-normal",
+        "passed": false,
+        "reason": "依据独立变化比较三种方案并选择策略，但没有说明算法实现应遵循的替换契约；测试算法边界和流程顺序不能代替前置条件、返回或失败约定。"
+      },
+      {
+        "case_id": "u13-boundary",
+        "passed": true,
+        "reason": "明确if不是缺陷，按认知成本与真实变化需要决定局部重构。"
+      },
+      {
+        "case_id": "u14-normal",
+        "passed": true,
+        "reason": "区分普通与组合模型，渐进迁移，保留旧行为并给出回归与新增场景验证。"
+      },
+      {
+        "case_id": "u14-boundary",
+        "passed": true,
+        "reason": "识别缺参数及判空导致的非等价风险，要求完整输入与行为验证。"
+      }
+    ]
+  }
+}

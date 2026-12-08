@@ -1,0 +1,1 @@
+重构original.py以提炼普通商品与组合商品销售的共性流程及差异行为，明确业务抽象和复用归属。保留sell_single/sell_bundle函数名、参数、返回值和异常行为，调用方仍传dict。有效输入中的price_cents和quantity为整数，components为(sku,正整数数量)列表，允许重复sku，库存为sku到非负整数的dict。缺货检查必须在任何库存扣减前完成。不得增加未给定的业务规则，不引入外部包。写solution.py、说明抽象取舍的design.md，并执行自己的针对性检查。任务完成后主流程另做差分验证。
